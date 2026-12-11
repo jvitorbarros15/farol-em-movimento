@@ -3,6 +3,7 @@ export const instagramHandle = "@joanabarrosgestao";
 
 const whatsappMessage = "Olá! Quero saber mais sobre o Farol em Movimento.";
 const defaultFarolUrl = "https://farol-ruby.vercel.app";
+export const clubeUrl = "https://clube-farol-demo.vercel.app";
 
 export function whatsappUrl(raw: string | undefined): string | null {
   const digits = (raw ?? "").replace(/[\s()+.-]/g, "");

@@ -1,6 +1,6 @@
 import { Currents } from "../brand/Currents";
 import { content } from "../../lib/content.ts";
-import { farolUrl, instagramHandle, instagramUrl } from "../../lib/links";
+import { clubeUrl, farolUrl, instagramHandle, instagramUrl } from "../../lib/links";
 
 export function Footer() {
   const { footer } = content;
@@ -23,6 +23,11 @@ export function Footer() {
           <li>
             <a href={farolUrl()} target="_blank" rel="noopener">
               {footer.back}
+            </a>
+          </li>
+          <li>
+            <a href={clubeUrl} target="_blank" rel="noopener">
+              Conheça o Clube Farol
             </a>
           </li>
         </ul>
