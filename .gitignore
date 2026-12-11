@@ -1,0 +1,12 @@
+node_modules
+.next
+.env*.local
+*.md
+.superpowers/
+.impeccable/
+next-env.d.ts
+*.tsbuildinfo
+.taste-skill/
+.vercel
+.forja/state/
+.env*
