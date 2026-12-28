@@ -1,6 +1,6 @@
 import { content } from "../../lib/content.ts";
 
-export function Challenges() {
+export function Challenges({ ctaHref }: { ctaHref: string }) {
   const { challenges } = content;
   return (
     <section id="desafios" className="section challenges" aria-labelledby="challenges-title">
@@ -20,11 +20,21 @@ export function Challenges() {
         </div>
         <div className="challenges__side reveal">
           <article className="featured" aria-labelledby="featured-title">
-            <p className="featured__label">{challenges.exampleLabel}</p>
-            <h3 id="featured-title">{challenges.exampleTitle}</h3>
-            <p>{challenges.exampleText}</p>
+            <p className="featured__label">{challenges.next.label}</p>
+            <h3 id="featured-title">{challenges.next.title}</h3>
+            <p className="featured__tagline">{challenges.next.tagline}</p>
+            <p>{challenges.next.text}</p>
+            <p className="featured__dates">{challenges.next.dates}</p>
+            <p className="featured__call">{challenges.next.call}</p>
+            <a className="btn btn--gold" href={ctaHref} target="_blank" rel="noopener noreferrer">
+              {challenges.next.cta}
+            </a>
           </article>
-          <p className="challenges__note">{challenges.note}</p>
+          <article className="past" aria-labelledby="past-title">
+            <p className="past__label">{challenges.past.label}</p>
+            <h3 id="past-title">{challenges.past.title}</h3>
+            <p>{challenges.past.text}</p>
+          </article>
         </div>
       </div>
     </section>

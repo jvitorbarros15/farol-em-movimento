@@ -22,7 +22,7 @@ afterEach(() => {
 test("builds a wa.me link with the encoded message", () => {
   assert.equal(
     whatsappUrl("5511999999999"),
-    "https://wa.me/5511999999999?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20o%20Farol%20em%20Movimento.",
+    "https://wa.me/5511999999999?text=Ol%C3%A1!%20Quero%20participar%20do%20Desafio%2021%20em%20Movimento.",
   );
 });
 

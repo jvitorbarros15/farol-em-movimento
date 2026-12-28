@@ -1,7 +1,7 @@
 export const instagramUrl = "https://www.instagram.com/joanabarrosgestao/";
 export const instagramHandle = "@joanabarrosgestao";
 
-const whatsappMessage = "Olá! Quero saber mais sobre o Farol em Movimento.";
+const whatsappMessage = "Olá! Quero participar do Desafio 21 em Movimento.";
 const defaultFarolUrl = "https://farol-ruby.vercel.app";
 export const clubeUrl = "https://clube-farol-demo.vercel.app";
 

@@ -24,7 +24,7 @@ export function Hero({ ctaHref }: { ctaHref: string }) {
           <p className="hero__lead">{hero.lead}</p>
           <div className="hero__actions">
             <a className="btn" href={ctaHref} target="_blank" rel="noopener noreferrer">
-              {content.cta}
+              {hero.cta}
             </a>
             <a className="btn btn--ghost" href="#desafios">
               {hero.secondary}

@@ -12,6 +12,7 @@ export const content = {
   hero: {
     eyebrow: "Para mulheres 40+",
     lead: "Educação em saúde que une conhecimento e prática, com orientação profissional e no ritmo de cada fase da vida.",
+    cta: "Quero participar do novo desafio!",
     secondary: "Conhecer os desafios",
   },
   about: {
@@ -36,16 +37,25 @@ export const content = {
   challenges: {
     title: "Desafios e experiências especiais",
     lead: "Além dos programas e conteúdos, o Farol em Movimento propõe desafios: períodos curtos, com um foco claro e orientação profissional, para colocar o conhecimento em prática.",
-    exampleLabel: "Um dos desafios",
-    exampleTitle: "Desafio 15 dias sem açúcar",
-    exampleText:
-      "Quinze dias para olhar com atenção para a sua relação com o açúcar, fazer novas escolhas e ser acompanhada por quem entende do assunto.",
+    next: {
+      label: "Novo desafio | Inscrições gratuitas",
+      title: "Desafio 21 em Movimento",
+      tagline: "21 dias. 21 minutos. Uma decisão.",
+      text: "Uma experiência de 21 dias que une caminhada, conhecimento sobre saúde e metabolismo, construção de hábitos e uma comunidade de mulheres evoluindo juntas.",
+      dates: "30/12 a 19/01",
+      call: "Não espere o ano mudar para começar a mudar sua vida.",
+      cta: "Quero participar",
+    },
+    past: {
+      label: "Experiência já realizada",
+      title: "Desafio 15 dias sem açúcar",
+      text: "Nossa primeira experiência coletiva de construção de hábitos e escolhas mais conscientes.",
+    },
     traits: [
       { title: "Um foco, um período", text: "Você sabe o que está fazendo e por quê." },
       { title: "Orientação profissional", text: "Cada etapa conta com quem entende do tema." },
       { title: "No seu ritmo", text: "Respeito à sua fase da vida, sem cobrança." },
     ],
-    note: "Datas e detalhes de cada desafio são combinados com a equipe. Fale com a gente para saber o que vem por aí.",
   },
   testimonials: {
     title: "Quem já viveu",
