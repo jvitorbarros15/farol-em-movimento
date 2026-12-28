@@ -21,7 +21,7 @@ export default function Home() {
         <Hero ctaHref={ctaHref} />
         <About />
         <Pillars />
-        <Challenges />
+        <Challenges ctaHref={ctaHref} />
         <Testimonials />
         <Steps />
         <FinalCta ctaHref={ctaHref} />

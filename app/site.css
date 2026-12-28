@@ -548,9 +548,73 @@ a {
   font-weight: 400;
 }
 
-.featured p:last-child {
-  margin-top: 18px;
+.featured p {
+  margin-top: 16px;
   font-size: 1.0625rem;
+}
+
+.featured .featured__label {
+  margin-top: 0;
+  font-size: 0.8125rem;
+}
+
+.featured .featured__tagline,
+.featured .featured__call {
+  color: var(--mustard);
+}
+
+.featured .featured__tagline {
+  margin-top: 10px;
+  font-size: 1.1875rem;
+}
+
+.featured .featured__dates {
+  font-weight: 600;
+  font-size: 1.125rem;
+}
+
+.featured .btn {
+  margin-top: 28px;
+  width: 100%;
+}
+
+.btn--gold {
+  background: var(--mustard);
+  border-color: var(--mustard);
+  color: var(--plum-night);
+}
+
+.btn--gold:hover {
+  background: var(--linen);
+  border-color: var(--linen);
+  color: var(--plum-night);
+}
+
+.past {
+  margin-top: 20px;
+  border-radius: 20px;
+  padding: 22px 24px;
+  background: var(--linen);
+  border: 1px solid var(--sand-deep);
+}
+
+.past__label {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--sage-ink);
+}
+
+.past h3 {
+  margin-top: 8px;
+  font-size: 1.5rem;
+  font-weight: 400;
+  color: var(--plum);
+}
+
+.past p:last-child {
+  margin-top: 6px;
 }
 
 .challenges__note {
